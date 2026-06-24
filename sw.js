@@ -1,5 +1,5 @@
 // !! Bump CACHE_VERSION on every deploy to force phones to update !!
-const CACHE_VERSION = 'poland-v7';
+const CACHE_VERSION = 'poland-v8';
 const SHELL_CACHE   = `poland-shell-${CACHE_VERSION}`;
 const TILE_CACHE    = 'poland-tiles-v1';
 const WIKI_CACHE    = 'poland-wiki-v1';
